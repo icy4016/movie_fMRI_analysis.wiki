@@ -4,4 +4,12 @@ Here I'll briefly describe what our team (4 people people) has done in the past 
 
 The processes can be summarized as:
 1). fMRI data preprocessing
-2). 
+2). create 1000-unit (or 1050-volume nii files for later analysis)
+3). create 17-network ROI masks
+4). create inter-subject similarity (ISS) measures..
+5). match with movie segments
+6). repeat for 3 window sizes (10s, 20s, and 30s)
+7). modularity index measures
+8). compute anti-correlations quantitatively/qualitatively...
+9). download rs-fMRI data for more comparisons...
+10. to be continued...
