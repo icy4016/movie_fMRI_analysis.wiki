@@ -1,0 +1,3 @@
+For the step 1: we have to download the dataset from openneuro.org. While it may be possible to download individual .nii.gz and .tsv files, it may be easier/handier to utilize the Amazon Web Services (AWS) to download all the files in [one line of command](https://www.sciencedirect.com/science/article/pii/S1053811920301749) For both ds002837 (Naturalistic Neuroimaging Database) and ds000221 (Mind-Brain-Body Leipzig) dataset, we used 
+ < aws s3 sync --no-sign-request s3://openneuro.org/ds00xxxx your-drive-location-with-folder-name/ >
+separately. It took almost 1 day to finish both dataset. Be mindful about the huge storage space one has to prepare.
